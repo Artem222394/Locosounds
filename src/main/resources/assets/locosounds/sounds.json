@@ -1,0 +1,50 @@
+{
+  "ground_roll": {
+    "sounds": [
+      {
+        "name": "locosounds:ground_roll",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ground_motor": {
+    "sounds": [
+      {
+        "name": "locosounds:ground_motor",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ground_brake": {
+    "sounds": [
+      {
+        "name": "locosounds:ground_brake",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "metro_roll": {
+    "sounds": [
+      {
+        "name": "locosounds:metro_roll",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "metro_motor": {
+    "sounds": [
+      {
+        "name": "locosounds:metro_motor",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "metro_brake": {
+    "sounds": [
+      {
+        "name": "locosounds:metro_brake",
+        "attenuation_distance": 48
+      }
+    ]
+  }
+}
