@@ -1,0 +1,28 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+version = '1.0.0'
+group = 'com.example.locosounds'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.ryanhcode.dev/releases' } }
+        filter { includeGroup('dev.ryanhcode.sable-companion') }
+    }
+}
+neoForge {
+    version = '21.1.267'
+    runs {
+        client { client() }
+    }
+    mods {
+        locosounds { sourceSet sourceSets.main }
+    }
+}
+dependencies {
+    jarJar(api('dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:[1.6.0,)')) {
+        version { prefer '1.6.0' }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

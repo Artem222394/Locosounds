@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "locosounds:block/ground_train_sound"
+    }
+  }
+}
